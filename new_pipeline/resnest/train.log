@@ -1,0 +1,176 @@
+2025-06-27 09:54:14: Using device: cuda
+2025-06-27 09:54:14: Loading metadata...
+2025-06-27 09:54:14: Training samples: 792000, Validation samples: 198000
+2025-06-27 09:54:14: Loading mean image from /Home/Users/jbassil/WORK/Writer Identification/new_code_removed_1_sample_SIFT_only/new_results/resnest/mean_image.dump
+2025-06-27 09:54:25: Initializing model...
+2025-06-27 09:54:26: Starting training loop...
+2025-06-27 09:54:26: 
+=== Epoch 0 ===
+2025-06-27 10:25:52: [Train] Epoch 0: Acc = 11.24%, Loss = 4.7782, 419.9 samples/sec
+2025-06-27 10:25:52: Starting validation...
+2025-06-27 10:28:13: [Validation] Epoch 0: Acc = 20.19%
+2025-06-27 10:28:14: New best model saved with accuracy 20.19%
+2025-06-27 10:28:14: 
+=== Epoch 1 ===
+2025-06-27 10:59:40: [Train] Epoch 1: Acc = 27.13%, Loss = 2.9430, 419.9 samples/sec
+2025-06-27 10:59:40: Starting validation...
+2025-06-27 11:02:01: [Validation] Epoch 1: Acc = 30.26%
+2025-06-27 11:02:02: New best model saved with accuracy 30.26%
+2025-06-27 11:02:02: 
+=== Epoch 2 ===
+2025-06-27 11:33:25: [Train] Epoch 2: Acc = 35.58%, Loss = 2.4394, 420.5 samples/sec
+2025-06-27 11:33:25: Starting validation...
+2025-06-27 11:35:46: [Validation] Epoch 2: Acc = 34.67%
+2025-06-27 11:35:46: New best model saved with accuracy 34.67%
+2025-06-27 11:35:46: 
+=== Epoch 3 ===
+2025-06-27 12:07:10: [Train] Epoch 3: Acc = 41.46%, Loss = 2.1384, 420.4 samples/sec
+2025-06-27 12:07:10: Starting validation...
+2025-06-27 12:09:31: [Validation] Epoch 3: Acc = 36.28%
+2025-06-27 12:09:32: New best model saved with accuracy 36.28%
+2025-06-27 12:09:32: 
+=== Epoch 4 ===
+2025-06-27 12:40:56: [Train] Epoch 4: Acc = 46.39%, Loss = 1.9051, 420.4 samples/sec
+2025-06-27 12:40:56: Starting validation...
+2025-06-27 12:43:17: [Validation] Epoch 4: Acc = 37.72%
+2025-06-27 12:43:17: New best model saved with accuracy 37.72%
+2025-06-27 12:43:17: 
+=== Epoch 5 ===
+2025-06-27 13:14:40: [Train] Epoch 5: Acc = 51.08%, Loss = 1.6990, 420.7 samples/sec
+2025-06-27 13:14:40: Starting validation...
+2025-06-27 13:17:01: [Validation] Epoch 5: Acc = 37.90%
+2025-06-27 13:17:01: New best model saved with accuracy 37.90%
+2025-06-27 13:17:01: 
+=== Epoch 6 ===
+2025-06-27 13:48:23: [Train] Epoch 6: Acc = 55.70%, Loss = 1.5065, 420.9 samples/sec
+2025-06-27 13:48:23: Starting validation...
+2025-06-27 13:50:43: [Validation] Epoch 6: Acc = 38.98%
+2025-06-27 13:50:44: New best model saved with accuracy 38.98%
+2025-06-27 13:50:44: 
+=== Epoch 7 ===
+2025-06-27 14:22:07: [Train] Epoch 7: Acc = 60.40%, Loss = 1.3197, 420.7 samples/sec
+2025-06-27 14:22:07: Starting validation...
+2025-06-27 14:24:28: [Validation] Epoch 7: Acc = 38.45%
+2025-06-27 14:24:28: No improvement. Patience: 1/20
+2025-06-27 14:24:28: 
+=== Epoch 8 ===
+2025-06-27 14:55:55: [Train] Epoch 8: Acc = 65.02%, Loss = 1.1422, 419.6 samples/sec
+2025-06-27 14:55:55: Starting validation...
+2025-06-27 14:58:16: [Validation] Epoch 8: Acc = 38.36%
+2025-06-27 14:58:16: No improvement. Patience: 2/20
+2025-06-27 14:58:16: 
+=== Epoch 9 ===
+2025-06-27 15:52:33: [Train] Epoch 9: Acc = 69.76%, Loss = 0.9726, 243.2 samples/sec
+2025-06-27 15:52:33: Starting validation...
+2025-06-27 15:55:08: [Validation] Epoch 9: Acc = 38.01%
+2025-06-27 15:55:08: No improvement. Patience: 3/20
+2025-06-27 15:55:08: 
+=== Epoch 10 ===
+2025-06-27 16:30:07: [Train] Epoch 10: Acc = 74.20%, Loss = 0.8181, 377.2 samples/sec
+2025-06-27 16:30:07: Starting validation...
+2025-06-27 16:32:42: [Validation] Epoch 10: Acc = 37.27%
+2025-06-27 16:32:42: No improvement. Patience: 4/20
+2025-06-27 16:32:42: 
+=== Epoch 11 ===
+2025-06-27 17:07:41: [Train] Epoch 11: Acc = 78.43%, Loss = 0.6769, 377.2 samples/sec
+2025-06-27 17:07:41: Starting validation...
+2025-06-27 17:10:16: [Validation] Epoch 11: Acc = 37.64%
+2025-06-27 17:10:16: No improvement. Patience: 5/20
+2025-06-27 17:10:16: 
+=== Epoch 12 ===
+2025-06-27 17:45:13: [Train] Epoch 12: Acc = 82.00%, Loss = 0.5608, 377.7 samples/sec
+2025-06-27 17:45:13: Starting validation...
+2025-06-27 17:47:48: [Validation] Epoch 12: Acc = 37.21%
+2025-06-27 17:47:48: No improvement. Patience: 6/20
+2025-06-27 17:47:48: 
+=== Epoch 13 ===
+2025-06-27 18:22:46: [Train] Epoch 13: Acc = 85.24%, Loss = 0.4615, 377.4 samples/sec
+2025-06-27 18:22:46: Starting validation...
+2025-06-27 18:25:21: [Validation] Epoch 13: Acc = 36.84%
+2025-06-27 18:25:21: No improvement. Patience: 7/20
+2025-06-27 18:25:21: 
+=== Epoch 14 ===
+2025-06-27 19:00:19: [Train] Epoch 14: Acc = 87.94%, Loss = 0.3786, 377.4 samples/sec
+2025-06-27 19:00:19: Starting validation...
+2025-06-27 19:02:54: [Validation] Epoch 14: Acc = 36.73%
+2025-06-27 19:02:54: No improvement. Patience: 8/20
+2025-06-27 19:02:54: 
+=== Epoch 15 ===
+2025-06-27 19:37:52: [Train] Epoch 15: Acc = 90.09%, Loss = 0.3139, 377.4 samples/sec
+2025-06-27 19:37:52: Starting validation...
+2025-06-27 19:40:27: [Validation] Epoch 15: Acc = 36.84%
+2025-06-27 19:40:27: No improvement. Patience: 9/20
+2025-06-27 19:40:27: 
+=== Epoch 16 ===
+2025-06-27 20:15:26: [Train] Epoch 16: Acc = 91.96%, Loss = 0.2590, 377.4 samples/sec
+2025-06-27 20:15:26: Starting validation...
+2025-06-27 20:18:01: [Validation] Epoch 16: Acc = 36.82%
+2025-06-27 20:18:01: No improvement. Patience: 10/20
+2025-06-27 20:18:01: 
+=== Epoch 17 ===
+2025-06-27 20:53:00: [Train] Epoch 17: Acc = 93.51%, Loss = 0.2138, 377.3 samples/sec
+2025-06-27 20:53:00: Starting validation...
+2025-06-27 20:55:35: [Validation] Epoch 17: Acc = 36.95%
+2025-06-27 20:55:35: No improvement. Patience: 11/20
+2025-06-27 20:55:35: 
+=== Epoch 18 ===
+2025-06-27 21:30:33: [Train] Epoch 18: Acc = 94.79%, Loss = 0.1762, 377.4 samples/sec
+2025-06-27 21:30:33: Starting validation...
+2025-06-27 21:33:08: [Validation] Epoch 18: Acc = 36.87%
+2025-06-27 21:33:08: No improvement. Patience: 12/20
+2025-06-27 21:33:08: 
+=== Epoch 19 ===
+2025-06-27 22:08:06: [Train] Epoch 19: Acc = 95.78%, Loss = 0.1481, 377.5 samples/sec
+2025-06-27 22:08:06: Starting validation...
+2025-06-27 22:10:40: [Validation] Epoch 19: Acc = 37.39%
+2025-06-27 22:10:40: No improvement. Patience: 13/20
+2025-06-27 22:10:40: 
+=== Epoch 20 ===
+2025-06-27 22:45:38: [Train] Epoch 20: Acc = 96.76%, Loss = 0.1202, 377.6 samples/sec
+2025-06-27 22:45:38: Starting validation...
+2025-06-27 22:48:12: [Validation] Epoch 20: Acc = 37.24%
+2025-06-27 22:48:12: No improvement. Patience: 14/20
+2025-06-27 22:48:12: 
+=== Epoch 21 ===
+2025-06-27 23:23:09: [Train] Epoch 21: Acc = 97.47%, Loss = 0.0981, 377.8 samples/sec
+2025-06-27 23:23:09: Starting validation...
+2025-06-27 23:25:43: [Validation] Epoch 21: Acc = 37.86%
+2025-06-27 23:25:43: No improvement. Patience: 15/20
+2025-06-27 23:25:43: 
+=== Epoch 22 ===
+2025-06-28 00:00:42: [Train] Epoch 22: Acc = 98.10%, Loss = 0.0798, 377.4 samples/sec
+2025-06-28 00:00:42: Starting validation...
+2025-06-28 00:03:16: [Validation] Epoch 22: Acc = 37.67%
+2025-06-28 00:03:16: No improvement. Patience: 16/20
+2025-06-28 00:03:16: 
+=== Epoch 23 ===
+2025-06-28 00:38:15: [Train] Epoch 23: Acc = 98.57%, Loss = 0.0640, 377.4 samples/sec
+2025-06-28 00:38:15: Starting validation...
+2025-06-28 00:40:49: [Validation] Epoch 23: Acc = 38.45%
+2025-06-28 00:40:49: No improvement. Patience: 17/20
+2025-06-28 00:40:49: 
+=== Epoch 24 ===
+2025-06-28 01:15:47: [Train] Epoch 24: Acc = 98.95%, Loss = 0.0503, 377.6 samples/sec
+2025-06-28 01:15:47: Starting validation...
+2025-06-28 01:18:21: [Validation] Epoch 24: Acc = 38.64%
+2025-06-28 01:18:21: No improvement. Patience: 18/20
+2025-06-28 01:18:21: 
+=== Epoch 25 ===
+2025-06-28 01:53:17: [Train] Epoch 25: Acc = 99.17%, Loss = 0.0418, 377.8 samples/sec
+2025-06-28 01:53:17: Starting validation...
+2025-06-28 01:55:52: [Validation] Epoch 25: Acc = 38.87%
+2025-06-28 01:55:52: No improvement. Patience: 19/20
+2025-06-28 01:55:52: 
+=== Epoch 26 ===
+2025-06-28 02:30:48: [Train] Epoch 26: Acc = 99.33%, Loss = 0.0337, 377.7 samples/sec
+2025-06-28 02:30:48: Starting validation...
+2025-06-28 02:33:23: [Validation] Epoch 26: Acc = 39.27%
+2025-06-28 02:33:23: New best model saved with accuracy 39.27%
+2025-06-28 02:33:23: 
+=== Epoch 27 ===
+2025-06-28 03:08:20: [Train] Epoch 27: Acc = 99.45%, Loss = 0.0274, 377.8 samples/sec
+2025-06-28 03:08:20: Starting validation...
+2025-06-28 03:10:55: [Validation] Epoch 27: Acc = 39.37%
+2025-06-28 03:10:55: New best model saved with accuracy 39.37%
+2025-06-28 03:10:55: 
+=== Epoch 28 ===

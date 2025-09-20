@@ -1,0 +1,2 @@
+accuracy,correct_predictions,wrong_predictions,total_samples,mAP
+0.8022222222222222,722,178,900,0.6646432178932179

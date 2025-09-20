@@ -1,0 +1,350 @@
+2025-06-24 16:08:29.212635: Computing mean image ...
+2025-06-24 16:15:58.205260: Mean image computed.
+2025-06-24 16:15:58.215981: Mean image computed and saved to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/mean_image.npy
+2025-06-24 16:16:00.779281: Starting from scratch
+2025-06-24 16:16:00.780032: Starting training ...
+2025-06-24 16:16:00.781374: Epoch 0
+2025-06-24 16:24:59.419719: [Train]: Acc = 2.04%, Loss = 6.9852, 1470.4 samples/sec
+2025-06-24 16:25:42.465054: [Validation]: Acc = 4.74%
+2025-06-24 16:25:43.839507: New best model at epoch 0 (4.74%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-1
+2025-06-24 16:25:43.841918: Epoch 1
+2025-06-24 16:34:41.187555: [Train]: Acc = 7.97%, Loss = 4.8436, 1473.9 samples/sec
+2025-06-24 16:35:24.178955: [Validation]: Acc = 10.90%
+2025-06-24 16:35:24.666508: New best model at epoch 1 (10.90%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-2
+2025-06-24 16:35:24.680178: Epoch 2
+2025-06-24 16:44:22.139751: [Train]: Acc = 13.25%, Loss = 4.1184, 1473.6 samples/sec
+2025-06-24 16:45:05.199169: [Validation]: Acc = 14.99%
+2025-06-24 16:45:05.329546: New best model at epoch 2 (14.99%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-3
+2025-06-24 16:45:05.331989: Epoch 3
+2025-06-24 16:54:02.134103: [Train]: Acc = 17.02%, Loss = 3.7529, 1475.4 samples/sec
+2025-06-24 16:54:45.260461: [Validation]: Acc = 18.36%
+2025-06-24 16:54:45.554846: New best model at epoch 3 (18.36%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-4
+2025-06-24 16:54:45.557203: Epoch 4
+2025-06-24 17:03:42.607001: [Train]: Acc = 19.82%, Loss = 3.5220, 1474.7 samples/sec
+2025-06-24 17:04:25.714968: [Validation]: Acc = 20.02%
+2025-06-24 17:04:26.021653: New best model at epoch 4 (20.02%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-5
+2025-06-24 17:04:26.024007: Epoch 5
+2025-06-24 17:13:23.892268: [Train]: Acc = 22.09%, Loss = 3.3534, 1472.5 samples/sec
+2025-06-24 17:14:06.960818: [Validation]: Acc = 21.77%
+2025-06-24 17:14:07.130568: New best model at epoch 5 (21.77%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-6
+2025-06-24 17:14:07.132594: Epoch 6
+2025-06-24 17:23:04.299255: [Train]: Acc = 23.92%, Loss = 3.2208, 1474.4 samples/sec
+2025-06-24 17:23:47.369784: [Validation]: Acc = 23.11%
+2025-06-24 17:23:47.496663: New best model at epoch 6 (23.11%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-7
+2025-06-24 17:23:47.498671: Epoch 7
+2025-06-24 17:32:44.300606: [Train]: Acc = 25.45%, Loss = 3.1154, 1475.4 samples/sec
+2025-06-24 17:33:27.163417: [Validation]: Acc = 24.69%
+2025-06-24 17:33:27.359924: New best model at epoch 7 (24.69%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-8
+2025-06-24 17:33:27.361503: Epoch 8
+2025-06-24 17:42:25.078614: [Train]: Acc = 26.85%, Loss = 3.0250, 1472.9 samples/sec
+2025-06-24 17:43:08.093933: [Validation]: Acc = 25.56%
+2025-06-24 17:43:08.216578: New best model at epoch 8 (25.56%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-9
+2025-06-24 17:43:08.219158: Epoch 9
+2025-06-24 17:52:05.999343: [Train]: Acc = 27.95%, Loss = 2.9510, 1472.7 samples/sec
+2025-06-24 17:52:48.965013: [Validation]: Acc = 26.25%
+2025-06-24 17:52:49.089426: New best model at epoch 9 (26.25%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-10
+2025-06-24 17:52:49.091854: Epoch 10
+2025-06-24 18:01:46.919286: [Train]: Acc = 28.99%, Loss = 2.8855, 1472.6 samples/sec
+2025-06-24 18:02:29.942222: [Validation]: Acc = 27.25%
+2025-06-24 18:02:30.130286: New best model at epoch 10 (27.25%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-11
+2025-06-24 18:02:30.132832: Epoch 11
+2025-06-24 18:11:27.648660: [Train]: Acc = 30.00%, Loss = 2.8270, 1473.4 samples/sec
+2025-06-24 18:12:10.720329: [Validation]: Acc = 28.22%
+2025-06-24 18:12:10.948371: New best model at epoch 11 (28.22%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-12
+2025-06-24 18:12:10.950372: Epoch 12
+2025-06-24 18:21:08.022624: [Train]: Acc = 30.85%, Loss = 2.7757, 1474.7 samples/sec
+2025-06-24 18:21:50.950085: [Validation]: Acc = 28.25%
+2025-06-24 18:21:51.493129: New best model at epoch 12 (28.25%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-13
+2025-06-24 18:21:51.520997: Epoch 13
+2025-06-24 18:30:49.199549: [Train]: Acc = 31.65%, Loss = 2.7293, 1473.0 samples/sec
+2025-06-24 18:31:32.296794: [Validation]: Acc = 28.89%
+2025-06-24 18:31:32.706504: New best model at epoch 13 (28.89%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-14
+2025-06-24 18:31:32.708952: Epoch 14
+2025-06-24 18:40:30.052911: [Train]: Acc = 32.46%, Loss = 2.6855, 1473.9 samples/sec
+2025-06-24 18:41:13.279045: [Validation]: Acc = 29.83%
+2025-06-24 18:41:13.593266: New best model at epoch 14 (29.83%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-15
+2025-06-24 18:41:13.640194: Epoch 15
+2025-06-24 18:50:10.508146: [Train]: Acc = 33.01%, Loss = 2.6495, 1475.2 samples/sec
+2025-06-24 18:50:53.716198: [Validation]: Acc = 30.21%
+2025-06-24 18:50:54.252401: New best model at epoch 15 (30.21%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-16
+2025-06-24 18:50:54.254892: Epoch 16
+2025-06-24 18:59:52.406450: [Train]: Acc = 33.62%, Loss = 2.6160, 1471.7 samples/sec
+2025-06-24 19:00:35.190854: [Validation]: Acc = 30.52%
+2025-06-24 19:00:35.524043: New best model at epoch 16 (30.52%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-17
+2025-06-24 19:00:35.526427: Epoch 17
+2025-06-24 19:09:32.306919: [Train]: Acc = 34.27%, Loss = 2.5826, 1475.5 samples/sec
+2025-06-24 19:10:15.323709: [Validation]: Acc = 31.17%
+2025-06-24 19:10:15.806756: New best model at epoch 17 (31.17%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-18
+2025-06-24 19:10:15.808647: Epoch 18
+2025-06-24 19:19:13.429269: [Train]: Acc = 34.73%, Loss = 2.5539, 1473.2 samples/sec
+2025-06-24 19:19:56.403234: [Validation]: Acc = 31.14%
+2025-06-24 19:19:56.404131: No improvement. Patience counter: 1/20
+2025-06-24 19:19:56.405727: Epoch 19
+2025-06-24 19:28:52.912008: [Train]: Acc = 35.26%, Loss = 2.5247, 1476.2 samples/sec
+2025-06-24 19:29:35.960801: [Validation]: Acc = 31.76%
+2025-06-24 19:29:36.609195: New best model at epoch 19 (31.76%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-19
+2025-06-24 19:29:36.611220: Epoch 20
+2025-06-24 19:38:33.179144: [Train]: Acc = 35.75%, Loss = 2.4990, 1476.1 samples/sec
+2025-06-24 19:39:16.176866: [Validation]: Acc = 31.81%
+2025-06-24 19:39:17.145582: New best model at epoch 20 (31.81%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-20
+2025-06-24 19:39:17.148231: Epoch 21
+2025-06-24 19:48:13.374979: [Train]: Acc = 36.25%, Loss = 2.4749, 1477.0 samples/sec
+2025-06-24 19:48:56.169292: [Validation]: Acc = 31.96%
+2025-06-24 19:48:56.715344: New best model at epoch 21 (31.96%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-21
+2025-06-24 19:48:56.717131: Epoch 22
+2025-06-24 19:57:52.981033: [Train]: Acc = 36.64%, Loss = 2.4522, 1476.9 samples/sec
+2025-06-24 19:58:36.082611: [Validation]: Acc = 31.65%
+2025-06-24 19:58:36.083544: No improvement. Patience counter: 1/20
+2025-06-24 19:58:36.085117: Epoch 23
+2025-06-24 20:07:32.926109: [Train]: Acc = 37.03%, Loss = 2.4323, 1475.3 samples/sec
+2025-06-24 20:08:16.028495: [Validation]: Acc = 32.40%
+2025-06-24 20:08:16.702699: New best model at epoch 23 (32.40%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-22
+2025-06-24 20:08:16.734771: Epoch 24
+2025-06-24 20:17:13.638082: [Train]: Acc = 37.40%, Loss = 2.4120, 1475.1 samples/sec
+2025-06-24 20:17:56.764395: [Validation]: Acc = 32.58%
+2025-06-24 20:17:57.455673: New best model at epoch 24 (32.58%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-23
+2025-06-24 20:17:57.458123: Epoch 25
+2025-06-24 20:26:54.285582: [Train]: Acc = 37.84%, Loss = 2.3907, 1475.3 samples/sec
+2025-06-24 20:27:37.299463: [Validation]: Acc = 33.17%
+2025-06-24 20:27:38.177221: New best model at epoch 25 (33.17%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-24
+2025-06-24 20:27:38.198762: Epoch 26
+2025-06-24 20:36:35.287392: [Train]: Acc = 38.18%, Loss = 2.3733, 1474.6 samples/sec
+2025-06-24 20:37:18.230059: [Validation]: Acc = 33.05%
+2025-06-24 20:37:18.230945: No improvement. Patience counter: 1/20
+2025-06-24 20:37:18.232447: Epoch 27
+2025-06-24 20:46:15.062820: [Train]: Acc = 38.54%, Loss = 2.3561, 1475.3 samples/sec
+2025-06-24 20:46:58.083504: [Validation]: Acc = 33.18%
+2025-06-24 20:46:59.005723: New best model at epoch 27 (33.18%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-25
+2025-06-24 20:46:59.008350: Epoch 28
+2025-06-24 20:55:55.895171: [Train]: Acc = 38.89%, Loss = 2.3387, 1475.2 samples/sec
+2025-06-24 20:56:38.977886: [Validation]: Acc = 33.65%
+2025-06-24 20:56:42.462018: New best model at epoch 28 (33.65%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-26
+2025-06-24 20:56:42.484372: Epoch 29
+2025-06-24 21:05:38.877408: [Train]: Acc = 39.17%, Loss = 2.3237, 1476.5 samples/sec
+2025-06-24 21:06:21.972064: [Validation]: Acc = 33.36%
+2025-06-24 21:06:21.972949: No improvement. Patience counter: 1/20
+2025-06-24 21:06:21.975400: Epoch 30
+2025-06-24 21:15:18.530243: [Train]: Acc = 39.51%, Loss = 2.3097, 1476.1 samples/sec
+2025-06-24 21:16:01.586243: [Validation]: Acc = 33.81%
+2025-06-24 21:16:02.409513: New best model at epoch 30 (33.81%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-27
+2025-06-24 21:16:02.417722: Epoch 31
+2025-06-24 21:24:58.869801: [Train]: Acc = 39.81%, Loss = 2.2942, 1476.4 samples/sec
+2025-06-24 21:25:41.938077: [Validation]: Acc = 33.42%
+2025-06-24 21:25:41.939110: No improvement. Patience counter: 1/20
+2025-06-24 21:25:41.941356: Epoch 32
+2025-06-24 21:34:38.623068: [Train]: Acc = 40.06%, Loss = 2.2805, 1475.7 samples/sec
+2025-06-24 21:35:21.811400: [Validation]: Acc = 33.79%
+2025-06-24 21:35:21.812338: No improvement. Patience counter: 2/20
+2025-06-24 21:35:21.814517: Epoch 33
+2025-06-24 21:44:18.483196: [Train]: Acc = 40.38%, Loss = 2.2667, 1475.8 samples/sec
+2025-06-24 21:45:01.556080: [Validation]: Acc = 33.93%
+2025-06-24 21:45:02.294241: New best model at epoch 33 (33.93%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-28
+2025-06-24 21:45:02.296847: Epoch 34
+2025-06-24 21:53:58.720954: [Train]: Acc = 40.61%, Loss = 2.2542, 1476.4 samples/sec
+2025-06-24 21:54:41.536413: [Validation]: Acc = 34.15%
+2025-06-24 21:54:42.955748: New best model at epoch 34 (34.15%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-29
+2025-06-24 21:54:42.958171: Epoch 35
+2025-06-24 22:03:40.006855: [Train]: Acc = 40.82%, Loss = 2.2425, 1474.7 samples/sec
+2025-06-24 22:04:22.835663: [Validation]: Acc = 34.29%
+2025-06-24 22:04:23.530425: New best model at epoch 35 (34.29%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-30
+2025-06-24 22:04:23.532990: Epoch 36
+2025-06-24 22:13:21.185586: [Train]: Acc = 41.02%, Loss = 2.2328, 1473.1 samples/sec
+2025-06-24 22:14:04.241271: [Validation]: Acc = 34.29%
+2025-06-24 22:14:04.242252: No improvement. Patience counter: 1/20
+2025-06-24 22:14:04.243518: Epoch 37
+2025-06-24 22:23:01.133545: [Train]: Acc = 41.26%, Loss = 2.2210, 1475.2 samples/sec
+2025-06-24 22:23:44.090201: [Validation]: Acc = 34.49%
+2025-06-24 22:23:44.981733: New best model at epoch 37 (34.49%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-31
+2025-06-24 22:23:44.984172: Epoch 38
+2025-06-24 22:32:42.450199: [Train]: Acc = 41.51%, Loss = 2.2100, 1473.6 samples/sec
+2025-06-24 22:33:25.519712: [Validation]: Acc = 34.12%
+2025-06-24 22:33:25.520573: No improvement. Patience counter: 1/20
+2025-06-24 22:33:25.522140: Epoch 39
+2025-06-24 22:42:22.796999: [Train]: Acc = 41.74%, Loss = 2.1994, 1474.1 samples/sec
+2025-06-24 22:43:05.853914: [Validation]: Acc = 34.47%
+2025-06-24 22:43:05.854893: No improvement. Patience counter: 2/20
+2025-06-24 22:43:05.856089: Epoch 40
+2025-06-24 22:52:02.441422: [Train]: Acc = 44.43%, Loss = 2.0931, 1476.0 samples/sec
+2025-06-24 22:52:45.509664: [Validation]: Acc = 37.93%
+2025-06-24 22:52:46.422958: New best model at epoch 40 (37.93%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-32
+2025-06-24 22:52:46.425466: Epoch 41
+2025-06-24 23:01:43.415447: [Train]: Acc = 48.29%, Loss = 1.9493, 1474.9 samples/sec
+2025-06-24 23:02:26.251495: [Validation]: Acc = 38.06%
+2025-06-24 23:02:26.892590: New best model at epoch 41 (38.06%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-33
+2025-06-24 23:02:26.895174: Epoch 42
+2025-06-24 23:11:23.728906: [Train]: Acc = 48.45%, Loss = 1.9396, 1475.3 samples/sec
+2025-06-24 23:12:06.788319: [Validation]: Acc = 37.96%
+2025-06-24 23:12:06.789329: No improvement. Patience counter: 1/20
+2025-06-24 23:12:06.791508: Epoch 43
+2025-06-24 23:21:03.651158: [Train]: Acc = 48.59%, Loss = 1.9332, 1475.2 samples/sec
+2025-06-24 23:21:46.542001: [Validation]: Acc = 38.12%
+2025-06-24 23:21:49.785927: New best model at epoch 43 (38.12%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-34
+2025-06-24 23:21:49.788556: Epoch 44
+2025-06-24 23:30:46.590970: [Train]: Acc = 48.62%, Loss = 1.9289, 1475.4 samples/sec
+2025-06-24 23:31:29.880921: [Validation]: Acc = 38.20%
+2025-06-24 23:31:30.567313: New best model at epoch 44 (38.20%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-35
+2025-06-24 23:31:30.569773: Epoch 45
+2025-06-24 23:40:26.961287: [Train]: Acc = 48.74%, Loss = 1.9249, 1476.5 samples/sec
+2025-06-24 23:41:09.999359: [Validation]: Acc = 38.13%
+2025-06-24 23:41:10.000229: No improvement. Patience counter: 1/20
+2025-06-24 23:41:10.001832: Epoch 46
+2025-06-24 23:50:06.789009: [Train]: Acc = 48.77%, Loss = 1.9214, 1475.4 samples/sec
+2025-06-24 23:50:49.584302: [Validation]: Acc = 38.09%
+2025-06-24 23:50:49.585119: No improvement. Patience counter: 2/20
+2025-06-24 23:50:49.587253: Epoch 47
+2025-06-24 23:59:46.116578: [Train]: Acc = 48.85%, Loss = 1.9180, 1476.2 samples/sec
+2025-06-25 00:00:29.149716: [Validation]: Acc = 38.01%
+2025-06-25 00:00:29.150627: No improvement. Patience counter: 3/20
+2025-06-25 00:00:29.151992: Epoch 48
+2025-06-25 00:09:25.929984: [Train]: Acc = 48.92%, Loss = 1.9154, 1475.5 samples/sec
+2025-06-25 00:10:08.860525: [Validation]: Acc = 38.07%
+2025-06-25 00:10:08.861563: No improvement. Patience counter: 4/20
+2025-06-25 00:10:08.863883: Epoch 49
+2025-06-25 00:19:04.892886: [Train]: Acc = 48.96%, Loss = 1.9127, 1477.5 samples/sec
+2025-06-25 00:19:47.897584: [Validation]: Acc = 38.08%
+2025-06-25 00:19:47.898555: No improvement. Patience counter: 5/20
+2025-06-25 00:19:47.900636: Epoch 50
+2025-06-25 00:28:44.626772: [Train]: Acc = 48.98%, Loss = 1.9102, 1475.6 samples/sec
+2025-06-25 00:29:27.733647: [Validation]: Acc = 38.15%
+2025-06-25 00:29:27.734451: No improvement. Patience counter: 6/20
+2025-06-25 00:29:27.735671: Epoch 51
+2025-06-25 00:38:24.153013: [Train]: Acc = 49.06%, Loss = 1.9075, 1476.5 samples/sec
+2025-06-25 00:39:07.214749: [Validation]: Acc = 38.04%
+2025-06-25 00:39:07.215748: No improvement. Patience counter: 7/20
+2025-06-25 00:39:07.217339: Epoch 52
+2025-06-25 00:48:03.746852: [Train]: Acc = 49.09%, Loss = 1.9054, 1476.2 samples/sec
+2025-06-25 00:48:46.714279: [Validation]: Acc = 38.04%
+2025-06-25 00:48:46.715255: No improvement. Patience counter: 8/20
+2025-06-25 00:48:46.716526: Epoch 53
+2025-06-25 00:57:43.045833: [Train]: Acc = 49.17%, Loss = 1.9032, 1476.7 samples/sec
+2025-06-25 00:58:25.882158: [Validation]: Acc = 38.15%
+2025-06-25 00:58:25.883077: No improvement. Patience counter: 9/20
+2025-06-25 00:58:25.885116: Epoch 54
+2025-06-25 01:07:22.437566: [Train]: Acc = 49.22%, Loss = 1.9010, 1476.1 samples/sec
+2025-06-25 01:08:05.650767: [Validation]: Acc = 38.03%
+2025-06-25 01:08:05.651722: No improvement. Patience counter: 10/20
+2025-06-25 01:08:05.653654: Epoch 55
+2025-06-25 01:17:02.062727: [Train]: Acc = 49.26%, Loss = 1.8990, 1476.5 samples/sec
+2025-06-25 01:17:45.078493: [Validation]: Acc = 38.05%
+2025-06-25 01:17:45.079410: No improvement. Patience counter: 11/20
+2025-06-25 01:17:45.081405: Epoch 56
+2025-06-25 01:26:41.530049: [Train]: Acc = 49.28%, Loss = 1.8970, 1476.4 samples/sec
+2025-06-25 01:27:24.142538: [Validation]: Acc = 38.12%
+2025-06-25 01:27:24.143463: No improvement. Patience counter: 12/20
+2025-06-25 01:27:24.145532: Epoch 57
+2025-06-25 01:36:20.715942: [Train]: Acc = 49.29%, Loss = 1.8952, 1476.0 samples/sec
+2025-06-25 01:37:03.526887: [Validation]: Acc = 38.16%
+2025-06-25 01:37:03.527720: No improvement. Patience counter: 13/20
+2025-06-25 01:37:03.529134: Epoch 58
+2025-06-25 01:45:59.774309: [Train]: Acc = 49.33%, Loss = 1.8931, 1476.9 samples/sec
+2025-06-25 01:46:42.878261: [Validation]: Acc = 38.05%
+2025-06-25 01:46:42.879176: No improvement. Patience counter: 14/20
+2025-06-25 01:46:42.880966: Epoch 59
+2025-06-25 01:55:40.063700: [Train]: Acc = 49.35%, Loss = 1.8913, 1474.4 samples/sec
+2025-06-25 01:56:23.125986: [Validation]: Acc = 38.12%
+2025-06-25 01:56:23.126934: No improvement. Patience counter: 15/20
+2025-06-25 01:56:23.129142: Epoch 60
+2025-06-25 02:05:19.871498: [Train]: Acc = 49.42%, Loss = 1.8896, 1475.6 samples/sec
+2025-06-25 02:06:02.918928: [Validation]: Acc = 38.05%
+2025-06-25 02:06:02.919798: No improvement. Patience counter: 16/20
+2025-06-25 02:06:02.921149: Epoch 61
+2025-06-25 02:14:59.603356: [Train]: Acc = 49.51%, Loss = 1.8877, 1475.7 samples/sec
+2025-06-25 02:15:42.723188: [Validation]: Acc = 38.08%
+2025-06-25 02:15:42.724160: No improvement. Patience counter: 17/20
+2025-06-25 02:15:42.726221: Epoch 62
+2025-06-25 02:24:40.441890: [Train]: Acc = 49.48%, Loss = 1.8860, 1472.9 samples/sec
+2025-06-25 02:25:23.430833: [Validation]: Acc = 38.04%
+2025-06-25 02:25:23.431716: No improvement. Patience counter: 18/20
+2025-06-25 02:25:23.433352: Epoch 63
+2025-06-25 02:34:20.618362: [Train]: Acc = 50.12%, Loss = 1.8656, 1474.4 samples/sec
+2025-06-25 02:35:03.607351: [Validation]: Acc = 38.29%
+2025-06-25 02:35:04.246267: New best model at epoch 63 (38.29%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-36
+2025-06-25 02:35:04.248739: Epoch 64
+2025-06-25 02:44:01.455804: [Train]: Acc = 50.48%, Loss = 1.8524, 1474.3 samples/sec
+2025-06-25 02:44:44.530738: [Validation]: Acc = 38.31%
+2025-06-25 02:44:45.464524: New best model at epoch 64 (38.31%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-37
+2025-06-25 02:44:45.466955: Epoch 65
+2025-06-25 02:53:42.563036: [Train]: Acc = 50.53%, Loss = 1.8511, 1474.6 samples/sec
+2025-06-25 02:54:25.452693: [Validation]: Acc = 38.36%
+2025-06-25 02:54:26.326268: New best model at epoch 65 (38.36%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-38
+2025-06-25 02:54:26.328276: Epoch 66
+2025-06-25 03:03:23.284325: [Train]: Acc = 50.55%, Loss = 1.8505, 1475.0 samples/sec
+2025-06-25 03:04:06.185692: [Validation]: Acc = 38.34%
+2025-06-25 03:04:06.186759: No improvement. Patience counter: 1/20
+2025-06-25 03:04:06.188868: Epoch 67
+2025-06-25 03:13:03.270972: [Train]: Acc = 50.55%, Loss = 1.8501, 1474.6 samples/sec
+2025-06-25 03:13:46.411222: [Validation]: Acc = 38.32%
+2025-06-25 03:13:46.412304: No improvement. Patience counter: 2/20
+2025-06-25 03:13:46.414352: Epoch 68
+2025-06-25 03:22:42.864263: [Train]: Acc = 50.56%, Loss = 1.8497, 1476.4 samples/sec
+2025-06-25 03:23:25.645290: [Validation]: Acc = 38.33%
+2025-06-25 03:23:25.646273: No improvement. Patience counter: 3/20
+2025-06-25 03:23:25.647606: Epoch 69
+2025-06-25 03:32:22.360663: [Train]: Acc = 50.59%, Loss = 1.8494, 1475.7 samples/sec
+2025-06-25 03:33:05.500956: [Validation]: Acc = 38.33%
+2025-06-25 03:33:05.501788: No improvement. Patience counter: 4/20
+2025-06-25 03:33:05.502933: Epoch 70
+2025-06-25 09:15:59.050882: Loaded existing mean image from /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/mean_image.npy
+2025-06-25 09:16:08.461074: Restored from /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-38
+2025-06-25 09:16:08.461928: Starting training ...
+2025-06-25 09:16:08.464146: Epoch 0
+2025-06-25 09:25:10.806775: [Train]: Acc = 50.55%, Loss = 1.8505, 1460.3 samples/sec
+2025-06-25 09:25:53.569879: [Validation]: Acc = 38.34%
+2025-06-25 09:25:55.203655: New best model at epoch 0 (38.34%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-39
+2025-06-25 09:25:55.244710: Epoch 1
+2025-06-25 09:34:52.524695: [Train]: Acc = 50.56%, Loss = 1.8501, 1474.1 samples/sec
+2025-06-25 09:35:34.969990: [Validation]: Acc = 38.35%
+2025-06-25 09:35:35.746272: New best model at epoch 1 (38.35%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-40
+2025-06-25 09:35:35.748821: Epoch 2
+2025-06-25 09:44:33.134969: [Train]: Acc = 50.57%, Loss = 1.8497, 1473.8 samples/sec
+2025-06-25 09:45:15.478813: [Validation]: Acc = 38.35%
+2025-06-25 09:45:15.800668: New best model at epoch 2 (38.35%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-41
+2025-06-25 09:45:15.802856: Epoch 3
+2025-06-25 09:54:13.414071: [Train]: Acc = 50.55%, Loss = 1.8494, 1473.2 samples/sec
+2025-06-25 09:54:56.172458: [Validation]: Acc = 38.32%
+2025-06-25 09:54:56.173261: No improvement. Patience counter: 1/20
+2025-06-25 09:54:56.174600: Epoch 4
+2025-06-25 10:03:56.589809: [Train]: Acc = 50.57%, Loss = 1.8492, 1465.5 samples/sec
+2025-06-25 10:04:39.231737: [Validation]: Acc = 38.31%
+2025-06-25 10:04:39.232736: No improvement. Patience counter: 2/20
+2025-06-25 10:04:39.233992: Epoch 5
+2025-06-25 10:13:38.172170: [Train]: Acc = 50.57%, Loss = 1.8489, 1469.6 samples/sec
+2025-06-25 10:14:20.939651: [Validation]: Acc = 38.31%
+2025-06-25 10:14:20.940669: No improvement. Patience counter: 3/20
+2025-06-25 10:14:20.942392: Epoch 6
+2025-06-25 10:23:19.837469: [Train]: Acc = 50.57%, Loss = 1.8487, 1469.7 samples/sec
+2025-06-25 10:24:02.563856: [Validation]: Acc = 38.34%
+2025-06-25 10:24:02.564718: No improvement. Patience counter: 4/20
+2025-06-25 10:24:02.566371: Epoch 7
+2025-06-25 10:33:01.938704: [Train]: Acc = 50.60%, Loss = 1.8484, 1468.4 samples/sec
+2025-06-25 10:33:44.753195: [Validation]: Acc = 38.33%
+2025-06-25 10:33:44.753928: No improvement. Patience counter: 5/20
+2025-06-25 10:33:44.755191: Epoch 8
+2025-06-25 10:42:43.687657: [Train]: Acc = 50.60%, Loss = 1.8481, 1469.6 samples/sec
+2025-06-25 10:43:26.417260: [Validation]: Acc = 38.33%
+2025-06-25 10:43:26.418196: No improvement. Patience counter: 6/20
+2025-06-25 10:43:26.419747: Epoch 9
+2025-06-25 10:52:25.721249: [Train]: Acc = 50.61%, Loss = 1.8479, 1468.6 samples/sec
+2025-06-25 10:53:08.438714: [Validation]: Acc = 38.30%
+2025-06-25 10:53:08.439463: No improvement. Patience counter: 7/20
+2025-06-25 10:53:08.440581: Epoch 10
+2025-06-25 11:02:07.842153: [Train]: Acc = 50.61%, Loss = 1.8477, 1468.3 samples/sec
+2025-06-25 11:02:50.454851: [Validation]: Acc = 38.35%
+2025-06-25 11:02:50.455656: No improvement. Patience counter: 8/20
+2025-06-25 11:02:50.457003: Epoch 11
+2025-06-25 11:11:48.974943: [Train]: Acc = 50.62%, Loss = 1.8475, 1470.7 samples/sec
+2025-06-25 11:12:31.706097: [Validation]: Acc = 38.31%
+2025-06-25 11:12:31.707085: No improvement. Patience counter: 9/20
+2025-06-25 11:12:31.709440: Epoch 12
+2025-06-25 11:21:29.602969: [Train]: Acc = 50.62%, Loss = 1.8473, 1472.4 samples/sec
+2025-06-25 11:22:12.341784: [Validation]: Acc = 38.31%
+2025-06-25 11:22:12.342751: No improvement. Patience counter: 10/20
+2025-06-25 11:22:12.344414: Epoch 13
+2025-06-25 11:31:10.068167: [Train]: Acc = 50.62%, Loss = 1.8470, 1472.9 samples/sec
+2025-06-25 11:31:52.794471: [Validation]: Acc = 38.32%
+2025-06-25 11:31:52.795414: No improvement. Patience counter: 11/20
+2025-06-25 11:31:52.797462: Epoch 14
+2025-06-25 11:40:50.921316: [Train]: Acc = 50.61%, Loss = 1.8468, 1471.8 samples/sec
+2025-06-25 11:41:33.606232: [Validation]: Acc = 38.36%
+2025-06-25 11:41:34.767906: New best model at epoch 14 (38.36%). Saved checkpoint to /Home/Users/jbassil/WORK/Writer Identification/old_code_removed_1_sample/original_results/resnet/checkpoints/ckpt-42
+2025-06-25 11:41:34.785727: Epoch 15
